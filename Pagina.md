@@ -2,12 +2,12 @@
 
 [Materia: Laboratorio IV 2023](https://github.com/CodeSystem2022/Alibaba-Cuarto-Semestre/wiki/Semana-4#materia-laboratorio-iv-2023) [Python](https://github.com/CodeSystem2022/Alibaba-Cuarto-Semestre/wiki/Semana-4#python)
 
-        > Clase 03 Profundizando con Sistemas Numéricos y String-> Parte 2 - 14 de Septiembre de 2023. 
-           Parte 1 -> Trabajamos con el constructor bool()
-           Parte 2 -> Utilizamos el tipo str (String)
-           Parte 3 -> Trabajamos con las Colecciones
-           Parte 4 -> Sentencia de control if else
-           Parte 5 -> Terminamos con ciclos
+>Clase 03 Profundizando con Sistemas Numéricos y String-> Parte 2 - 14 de Septiembre de 2023. 
+Parte 1 -> Trabajamos con el constructor bool()
+Parte 2 -> Utilizamos el tipo str (String)
+Parte 3 -> Trabajamos con las Colecciones
+Parte 4 -> Sentencia de control if else
+Parte 5 -> Terminamos con ciclos
 
 1.3 Concatenación de String
 
