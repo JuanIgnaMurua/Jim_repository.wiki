@@ -1,22 +1,26 @@
 [Semana 6](https://github.com/CodeSystem2022/Alibaba-Cuarto-Semestre/wiki/Semana-4#semana-4) Fecha: 06/09 - 13/09
 
-[Materia: Laboratorio IV 2023](https://github.com/CodeSystem2022/Alibaba-Cuarto-Semestre/wiki/Semana-4#materia-laboratorio-iv-2023) [Python](https://github.com/CodeSystem2022/Alibaba-Cuarto-Semestre/wiki/Semana-4#python) Clase 03 Profundizando con Sistemas Numéricos y String-> Parte 2 - 14 de Septiembre de 2023. Parte 1 -> Trabajamos con el constructor bool()
+[Materia: Laboratorio IV 2023](https://github.com/CodeSystem2022/Alibaba-Cuarto-Semestre/wiki/Semana-4#materia-laboratorio-iv-2023) [Python](https://github.com/CodeSystem2022/Alibaba-Cuarto-Semestre/wiki/Semana-4#python)
 
-Parte 2 -> Utilizamos el tipo str (String)
+>  Clase 03 Profundizando con Sistemas Numéricos y String-> Parte 2 - 14 de Septiembre de 2023. 
 
-Parte 3 -> Trabajamos con las Colecciones
+> Parte 1 -> Trabajamos con el constructor bool()
 
-Parte 4 -> Sentencia de control if else
+> Parte 2 -> Utilizamos el tipo str (String)
 
-Parte 5 -> Terminamos con ciclos
+> Parte 3 -> Trabajamos con las Colecciones
 
-1.3 Concatenación de String
+> Parte 4 -> Sentencia de control if else
 
-1.4 Clase help()
+> Parte 5 -> Terminamos con ciclos
 
-Parte 1 -> Consulta con la clase str (String)
+> 1.3 Concatenación de String
 
-Parte 2 -> Consulta con el módulo math
+> 1.4 Clase help()
+
+> Parte 1 -> Consulta con la clase str (String)
+
+> Parte 2 -> Consulta con el módulo math
 
 [JavaSript](https://github.com/CodeSystem2022/Alibaba-Cuarto-Semestre/wiki/Semana-4#javasript) Clase 03 E-commerce Básico Parte 03 - 14 de agosto de 2023 3.1 Avanzamos en el Body
 
